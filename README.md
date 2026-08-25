@@ -4,6 +4,9 @@
 [resume-kody-deda.pdf](main/resume-kody-deda.pdf)
 
 ## How to use
+
+The template is [JSON Resume](https://jsonresume.org/)
+
 Install dependencies
 ```bash
 npm install
