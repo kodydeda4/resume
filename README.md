@@ -5,14 +5,12 @@
 
 ## How to use
 
-The template is [JSON Resume](https://jsonresume.org/)
-
 Install dependencies
 ```bash
 npm install
 ```
 
-Edit resume in JSON format
+Edit ([JSON Resume](https://jsonresume.org/))
 ```bash
 nvim main/resume.json
 ```
