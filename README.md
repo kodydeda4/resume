@@ -10,7 +10,7 @@ Install dependencies
 npm install
 ```
 
-Edit ([JSON Resume](https://jsonresume.org/))
+Edit [JSON Resume](https://jsonresume.org/)
 ```bash
 nvim main/resume.json
 ```
